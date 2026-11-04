@@ -1,0 +1,15 @@
+{
+  "name": "lemon_AgNP",
+  "description": "AgNPs prepared hydrothermally with Citrus limon extract (companion study).",
+  "uv_vis_csv": "uv_vis_measured.csv",
+  "crystallite_nm": 24,
+  "sem": [
+    {"file": "sem_30kx.png", "kind": "assemblies", "scale_bar_nm": 1000, "bar_region": [512, 532, 240, 400], "crop_rows": 512},
+    {"file": "sem_70kx.png", "kind": "subunits", "scale_bar_nm": 500, "bar_region": [512, 532, 240, 400], "crop_rows": 512}
+  ],
+  "plates": [
+    {"file": "plate_Ecoli.jpeg", "organism": "E. coli", "manual_mm": 30},
+    {"file": "plate_Bsubtilis.jpeg", "organism": "B. subtilis", "manual_mm": 36},
+    {"file": "plate_Calbicans.jpeg", "organism": "C. albicans", "manual_mm": 45, "seeds": [[487, 290], [306, 280]], "r_start_mm": 7.0}
+  ]
+}
