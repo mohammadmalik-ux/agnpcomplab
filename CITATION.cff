@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AgNP-CompLab: quantitative analysis of UV-Vis spectra, SEM images and inhibition-zone photographs of metal nanoparticles"
+version: 1.0.1
+date-released: 2026-11-04
+license: MIT
+repository-code: "https://github.com/mohammadmalik-ux/agnpcomplab"
+authors:
+  - family-names: Abood
+    given-names: Mohammad Malik
+    email: mohammad.malik@alkafeel.edu.iq
+    affiliation: "Department of Radiological Techniques, College of Health and Medical Technology, Alkafeel University, Najaf, Iraq"
+    orcid: "https://orcid.org/0000-0003-1471-9959"
+  - family-names: Jasim
+    given-names: Haneen Ali
+    affiliation: "Department of Physics, College of Science, Mustansiriyah University, Baghdad, Iraq"
+    orcid: "https://orcid.org/0009-0004-7546-8123"
+  - family-names: Dakhil
+    given-names: Osama Abdul Azeez
+    affiliation: "Department of Physics, College of Science, Mustansiriyah University, Baghdad, Iraq"
+    orcid: "https://orcid.org/0000-0002-6099-7311"
+  - family-names: Ahmed
+    given-names: Baida M.
+    affiliation: "Department of Physics, College of Science, Mustansiriyah University, Baghdad, Iraq"
+    orcid: "https://orcid.org/0000-0001-9315-1913"
+keywords: [nanoparticles, plasmonics, Mie theory, coupled-dipole approximation, SEM, image analysis, inhibition zone]
