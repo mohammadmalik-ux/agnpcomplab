@@ -1,0 +1,82 @@
+[
+ {
+  "aspect_max": 1.0,
+  "overlap": 0.0,
+  "ours_err_pct": 1.3097462801944904,
+  "imagej_err_pct": -5.097336918078598,
+  "ours_err_sd": 0.3673385131537915,
+  "imagej_err_sd": 0.21513457327706045,
+  "ours_recovery_pct": 89.09890551654247,
+  "imagej_recovery_pct": 101.39419757058624
+ },
+ {
+  "aspect_max": 1.0,
+  "overlap": 0.1,
+  "ours_err_pct": 4.8243285674625325,
+  "imagej_err_pct": -9.001536808639068,
+  "ours_err_sd": 0.48710899388685974,
+  "imagej_err_sd": 0.21800853497766,
+  "ours_recovery_pct": 80.78886001304181,
+  "imagej_recovery_pct": 109.99509853710332
+ },
+ {
+  "aspect_max": 1.0,
+  "overlap": 0.2,
+  "ours_err_pct": 9.401895380437699,
+  "imagej_err_pct": -10.672133944168777,
+  "ours_err_sd": 1.174772422889216,
+  "imagej_err_sd": 0.27638364198428983,
+  "ours_recovery_pct": 73.55759151698915,
+  "imagej_recovery_pct": 112.35579462141031
+ },
+ {
+  "aspect_max": 1.0,
+  "overlap": 0.3,
+  "ours_err_pct": 12.7484639645799,
+  "imagej_err_pct": -10.934919807045366,
+  "ours_err_sd": 0.7746073826001146,
+  "imagej_err_sd": 0.0525125410959569,
+  "ours_recovery_pct": 66.07387977722655,
+  "imagej_recovery_pct": 111.37410535804952
+ },
+ {
+  "aspect_max": 2.0,
+  "overlap": 0.0,
+  "ours_err_pct": 3.0707631469669856,
+  "imagej_err_pct": -10.125778630546103,
+  "ours_err_sd": 0.24395812060754474,
+  "imagej_err_sd": 0.8544769433488943,
+  "ours_recovery_pct": 87.2952622219227,
+  "imagej_recovery_pct": 114.24519656910576
+ },
+ {
+  "aspect_max": 2.0,
+  "overlap": 0.1,
+  "ours_err_pct": 6.218218556659856,
+  "imagej_err_pct": -12.548906681639073,
+  "ours_err_sd": 0.9209562928397097,
+  "imagej_err_sd": 0.41846171204442295,
+  "ours_recovery_pct": 78.30936128934336,
+  "imagej_recovery_pct": 120.56408771692229
+ },
+ {
+  "aspect_max": 2.0,
+  "overlap": 0.2,
+  "ours_err_pct": 10.38980874234156,
+  "imagej_err_pct": -14.581351858343103,
+  "ours_err_sd": 0.7810577347092281,
+  "imagej_err_sd": 0.7925310836843461,
+  "ours_recovery_pct": 71.13404981380002,
+  "imagej_recovery_pct": 123.07114301761938
+ },
+ {
+  "aspect_max": 2.0,
+  "overlap": 0.3,
+  "ours_err_pct": 14.57357275386856,
+  "imagej_err_pct": -14.775425853006206,
+  "ours_err_sd": 0.8619466824679672,
+  "imagej_err_sd": 0.23038892285798157,
+  "ours_recovery_pct": 64.18897792796564,
+  "imagej_recovery_pct": 120.09435053856957
+ }
+]
